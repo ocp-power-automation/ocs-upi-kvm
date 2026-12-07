@@ -1,8 +1,8 @@
 diff --git a/ocs_ci/ocs/node.py b/ocs_ci/ocs/node.py
-index f13b5e673..d045b9cfc 100644
+index f05dada94..2c2a5cf14 100644
 --- a/ocs_ci/ocs/node.py
 +++ b/ocs_ci/ocs/node.py
-@@ -441,7 +441,7 @@ def drain_nodes(node_names, timeout=1800, disable_eviction=False):
+@@ -442,7 +442,7 @@ def drain_nodes(node_names, timeout=1800, disable_eviction=False):
          else:
              ocp.exec_oc_cmd(
                  f"adm drain {node_names_str} --force=true --ignore-daemonsets "
