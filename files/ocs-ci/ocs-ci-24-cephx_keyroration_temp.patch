@@ -123,48 +123,48 @@ index bcd41fe27..cf1fea5c6 100644
  @ignore_leftovers
  class TestCephXDesiredKeyGenNegative:
 diff --git a/tests/functional/cephx_keyrotation/test_cephx_keyrotation_negative.py b/tests/functional/cephx_keyrotation/test_cephx_keyrotation_negative.py
-index 66b5c044c..677ddc6b4 100644
+index 6daae7aec..5930e2677 100644
 --- a/tests/functional/cephx_keyrotation/test_cephx_keyrotation_negative.py
 +++ b/tests/functional/cephx_keyrotation/test_cephx_keyrotation_negative.py
-@@ -50,7 +50,6 @@ CSI_POST_ROTATION_PVC_SIZE = 5
- 
- 
+@@ -51,7 +51,6 @@ CSI_POST_ROTATION_PVC_SIZE = 5
+
+
  @skipif_external_mode
 -@skipif_ocs_version("<4.21")
  @green_squad
  @ignore_leftovers
  class TestCephXKeyRotationNegative:
-@@ -318,7 +317,6 @@ class TestCephXKeyRotationNegative:
- 
+@@ -320,7 +319,6 @@ class TestCephXKeyRotationNegative:
+
      @pytest.mark.polarion_id("OCS-8157")
      @tier2
 -    @skipif_ocs_version("<4.21")
      def test_cephx_daemon_key_generation_decrease_rejected(
          self, cephx_keyrotation_setup
      ):
-@@ -426,7 +424,6 @@ class TestCephXKeyRotationNegative:
- 
- 
+@@ -428,7 +426,6 @@ class TestCephXKeyRotationNegative:
+
+
  @skipif_external_mode
 -@skipif_ocs_version("<4.21")
  @green_squad
  @ignore_leftovers
  class TestCephXKeyRotationNegativeOSD:
-@@ -607,7 +604,6 @@ class TestCephXKeyRotationNegativeOSD:
- 
- 
+@@ -609,7 +606,6 @@ class TestCephXKeyRotationNegativeOSD:
+
+
  @skipif_external_mode
 -@skipif_ocs_version("<4.21")
  @green_squad
  @ignore_leftovers
  class TestCephXKeyRotationNegativeEncryptedCSI:
 diff --git a/tests/functional/cephx_keyrotation/test_cephx_keyrotation_node_cordon.py b/tests/functional/cephx_keyrotation/test_cephx_keyrotation_node_cordon.py
-index a806fd512..453ae5ea3 100644
+index b0e826ab3..df29a3b6c 100644
 --- a/tests/functional/cephx_keyrotation/test_cephx_keyrotation_node_cordon.py
 +++ b/tests/functional/cephx_keyrotation/test_cephx_keyrotation_node_cordon.py
-@@ -32,7 +32,6 @@ MIN_OSD_NODES = 3
- 
- 
+@@ -33,7 +33,6 @@ MIN_OSD_NODES = 3
+
+
  @skipif_external_mode
 -@skipif_ocs_version("<4.21")
  @green_squad

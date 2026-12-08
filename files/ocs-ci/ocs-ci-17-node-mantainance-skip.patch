@@ -1,8 +1,8 @@
 diff --git a/tests/functional/z_cluster/nodes/test_nodes_maintenance.py b/tests/functional/z_cluster/nodes/test_nodes_maintenance.py
-index 67a85b8d0..4a2eb034d 100644
+index fe93dba56..a660d6c13 100644
 --- a/tests/functional/z_cluster/nodes/test_nodes_maintenance.py
 +++ b/tests/functional/z_cluster/nodes/test_nodes_maintenance.py
-@@ -43,6 +43,7 @@ from ocs_ci.framework.pytest_customization.marks import (
+@@ -49,6 +49,7 @@ from ocs_ci.framework.pytest_customization.marks import (
      brown_squad,
      skipif_hci_provider,
      skipif_rosa_hcp,
@@ -10,7 +10,7 @@ index 67a85b8d0..4a2eb034d 100644
      skipif_compact_mode,
      runs_on_provider,
  )
-@@ -155,6 +156,7 @@ class TestNodesMaintenance(ManageTest):
+@@ -342,6 +343,7 @@ class TestNodesMaintenance(ManageTest):
  
      @tier1
      @skipif_managed_service
@@ -18,7 +18,7 @@ index 67a85b8d0..4a2eb034d 100644
      @skipif_hci_provider
      @pytest.mark.parametrize(
          argnames=["node_type"],
-@@ -233,6 +235,7 @@ class TestNodesMaintenance(ManageTest):
+@@ -420,6 +422,7 @@ class TestNodesMaintenance(ManageTest):
  
      @tier4a
      @skipif_bm
@@ -26,15 +26,15 @@ index 67a85b8d0..4a2eb034d 100644
      @skipif_managed_service
      @pytest.mark.parametrize(
          argnames=["node_type"],
-@@ -315,6 +318,7 @@ class TestNodesMaintenance(ManageTest):
-         self.sanity_helpers.delete_resources()
+@@ -514,6 +517,7 @@ class TestNodesMaintenance(ManageTest):
+         return drain
  
      @tier3
 +    @skipif_ibm_power
      @pytest.mark.parametrize(
          argnames=["nodes_type"],
          argvalues=[
-@@ -351,6 +355,7 @@ class TestNodesMaintenance(ManageTest):
+@@ -560,6 +564,7 @@ class TestNodesMaintenance(ManageTest):
  
      @tier2
      @pytest.mark.polarion_id("OCS-1274")
@@ -42,7 +42,7 @@ index 67a85b8d0..4a2eb034d 100644
      @skipif_compact_mode
      def test_2_nodes_different_types(
          self, pvc_factory, pod_factory, bucket_factory, rgw_bucket_factory
-@@ -514,6 +519,7 @@ class TestNodesMaintenance(ManageTest):
+@@ -723,6 +728,7 @@ class TestNodesMaintenance(ManageTest):
  
      @skipif_managed_service
      @skipif_more_than_three_workers

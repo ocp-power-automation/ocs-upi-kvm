@@ -1,8 +1,8 @@
 diff --git a/ocs_ci/helpers/helpers.py b/ocs_ci/helpers/helpers.py
-index f41479b88..6fd1eb4a6 100644
+index a39c38149..d8d79fcc1 100644
 --- a/ocs_ci/helpers/helpers.py
 +++ b/ocs_ci/helpers/helpers.py
-@@ -133,7 +133,7 @@ def apply_resource(**kwargs):
+@@ -135,7 +135,7 @@ def apply_resource(**kwargs):
      return ocs_obj
  
  
@@ -11,7 +11,7 @@ index f41479b88..6fd1eb4a6 100644
      """
      Wait for a resource to get to a given status
  
-@@ -1418,7 +1418,7 @@ def validate_cephfilesystem(fs_name, namespace=None):
+@@ -1420,7 +1420,7 @@ def validate_cephfilesystem(fs_name, namespace=None):
          return False
  
      try:
@@ -20,7 +20,7 @@ index f41479b88..6fd1eb4a6 100644
              for out in pools:
                  result = out.get("name")
                  if result == fs_name:
-@@ -1808,7 +1808,7 @@ def create_build_from_docker_image(
+@@ -1810,7 +1810,7 @@ def create_build_from_docker_image(
          oc_cmd += f"--kubeconfig {kubeconfig} "
      oc_cmd += command
      logger.info(f"Running command {oc_cmd}")
@@ -29,7 +29,7 @@ index f41479b88..6fd1eb4a6 100644
      if result.stderr.decode():
          raise UnavailableBuildException(
              f"Build creation failed with error: {result.stderr.decode()}"
-@@ -2275,6 +2275,14 @@ def change_default_storageclass(scname):
+@@ -2277,6 +2277,14 @@ def change_default_storageclass(scname):
      """
      default_sc = get_default_storage_class()
      ocp_obj = ocp.OCP(kind="StorageClass")
@@ -44,7 +44,7 @@ index f41479b88..6fd1eb4a6 100644
      if default_sc:
          # Change the existing default Storageclass annotation to false
          for sc in default_sc:
-@@ -2286,17 +2294,6 @@ def change_default_storageclass(scname):
+@@ -2288,17 +2296,6 @@ def change_default_storageclass(scname):
              patch_cmd = f"patch storageclass {sc} -p" + patch
              ocp_obj.exec_oc_cmd(command=patch_cmd)
  
